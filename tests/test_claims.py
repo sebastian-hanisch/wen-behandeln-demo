@@ -1,9 +1,9 @@
 """Befunde: jede Zahl der README steht hier (Zahl -> Test, siehe README „Befunde“).
 
 Zwei Arten von Prüfung:
-  * **Neu gemessen** (`test_remeasure_*`): Welten glatt und Falle, Schätzer Rohdifferenz und T-linear, alle 20 Populationen x 7 Pilotumfänge x 50 Piloten
+  * **Neu gemessen** (`test_remeasure_*`): Welten glatt, Wechselwirkung und Falle, Schätzer Rohdifferenz und T-linear, alle 20 Populationen x 7 Pilotumfänge x 50 Piloten
     mit den Seeds der Messreihe; die Kurven und Kipppunkte stimmen mit `precomputed_sweeps.json` überein (Toleranz 1e-3, die Datei ist auf 4 Stellen gerundet).
-  * **Gegen die Datei** (`test_readme_*`): Zahlen der Schrumpfung, des Waldes, der Kopplung und aller Welten stehen als Messung der Datei, nicht neu gemessen;
+  * **Gegen die Datei** (`test_readme_*`): Zahlen der Schrumpfung, des Waldes und der Null-Welt stehen als Messung der Datei, nicht neu gemessen;
     hier ist geprüft, dass der Text der README genau diese Werte nennt und dass die gezählten Aussagen („in 20 von 20 Populationen“) in der Datei stimmen.
 Wald-Zahlen (T-Wald) sind nur gegen die Datei geprüft, nicht neu gemessen."""
 
